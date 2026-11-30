@@ -6,108 +6,75 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 3 0 obj
-<< /Title (Wilson Jr Premium International CV) >>
+<< /Title (Wilson Jr One Page CV) >>
 endobj
 4 0 obj
-<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 3538 >>
+<< /Length 4725 >>
 stream
-0.10 0.16 0.25 rg BT /F2 20 Tf 1 0 0 1 50 785 Tm (WILSON DA SILVA WANDERLEY JUNIOR) Tj ET
-0.02 0.50 0.59 rg BT /F2 10 Tf 1 0 0 1 50 751 Tm (FULL-STACK SOFTWARE DEVELOPER  |  JAVA & SPRING BOOT  |  REACT & NEXT.JS) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 726 Tm (fluwnense45@gmail.com  |  +55 61 99959-3358  |  Brasilia, Brazil) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 709 Tm (github.com/wilsonjr-create  |  linkedin.com/in/wilsonjr99) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 692 Tm (wilsonjrdev-portfolio.vercel.app  |  Open to Europe relocation and worldwide remote work) Tj ET
-0.82 0.87 0.90 RG 0.6 w 50 686 m 545 686 l S
-0.02 0.50 0.59 rg BT /F2 10 Tf 1 0 0 1 50 675 Tm (PROFESSIONAL PROFILE) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 647 Tm (Full-Stack Software Developer and Information Systems graduate with more than three years of) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 630 Tm (professional experience at IEE, working in both company software development and IT support.) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 613 Tm (Builds responsive web applications and data-integrated workflows with React, Next.js, TypeScript,) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 596 Tm (Supabase and PostgreSQL, while specializing further in Java and Spring Boot backend engineering.) Tj ET
-0.82 0.87 0.90 RG 0.6 w 50 590 m 545 590 l S
-0.02 0.50 0.59 rg BT /F2 10 Tf 1 0 0 1 50 579 Tm (PROFESSIONAL EXPERIENCE) Tj ET
-0.10 0.16 0.25 rg BT /F2 10 Tf 1 0 0 1 50 551 Tm (FULL-STACK DEVELOPER & IT SUPPORT SPECIALIST  |  IEE) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 528 Tm (Instituto Evolutivo de Educacao  |  July 2023 - October 2026  |  Brazil) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 511 Tm (- Developed and maintained company application features with JavaScript, TypeScript, React and Next.js.) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 494 Tm (- Created responsive interfaces and reusable components; worked with data and authentication) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 477 Tm (  integrations using Supabase and PostgreSQL.) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 460 Tm (- Investigated software defects, diagnosed user-reported problems and documented technical solutions.) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 443 Tm (- Supported IT operations, Windows systems, networking and daily technical requests.) Tj ET
-0.82 0.87 0.90 RG 0.6 w 50 437 m 545 437 l S
-0.02 0.50 0.59 rg BT /F2 10 Tf 1 0 0 1 50 426 Tm (TECHNICAL SKILLS) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 398 Tm (BACKEND: Java, Spring Boot, REST APIs, SQL, PostgreSQL, Supabase, auth, integration, webhooks.) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 381 Tm (FRONTEND: TypeScript, JavaScript, React, Next.js, HTML5, CSS3, Tailwind CSS, responsive UI.) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 364 Tm (ENGINEERING: Git, GitHub, debugging, deployments, technical documentation, troubleshooting.) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 347 Tm (AI: LLM fundamentals, generative AI, AI assistants, copilots and agent concepts.) Tj ET
-0.82 0.87 0.90 RG 0.6 w 50 341 m 545 341 l S
-0.02 0.50 0.59 rg BT /F2 10 Tf 1 0 0 1 50 330 Tm (LANGUAGES) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 302 Tm (Portuguese - Native  |  Spanish - Fluent  |  English - Intermediate \(B1\)) Tj ET
-0.82 0.87 0.90 RG 0.5 w 50 38 m 545 38 l S
-0.35 0.42 0.49 rg BT /F1 7 Tf 1 0 0 1 50 24 Tm (WILSON JR. | SOFTWARE ENGINEERING) Tj ET
-0.35 0.42 0.49 rg BT /F1 7 Tf 1 0 0 1 535 24 Tm (1) Tj ET
+0.11 0.16 0.24 rg BT /F2 19 Tf 1 0 0 1 48 792 Tm (WILSON DA SILVA WANDERLEY JUNIOR) Tj ET
+0.03 0.45 0.56 rg BT /F2 10 Tf 1 0 0 1 48 760 Tm (FULL-STACK SOFTWARE DEVELOPER | JAVA & SPRING BOOT | REACT & NEXT.JS) Tj ET
+0.35 0.40 0.47 rg BT /F1 8.2 Tf 1 0 0 1 48 737 Tm (Brasilia, Brazil | +55 61 99959-3358 | fluwnense45@gmail.com) Tj ET
+0.35 0.40 0.47 rg BT /F1 8.2 Tf 1 0 0 1 48 723 Tm (github.com/wilsonjr-create | linkedin.com/in/wilsonjr99 | wilsonjrdev-portfolio.vercel.app) Tj ET
+0.83 0.88 0.91 RG 0.65 w 48 718 m 547 718 l S
+0.03 0.45 0.56 rg BT /F2 9.6 Tf 1 0 0 1 48 709 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 682 Tm (Full-Stack Software Developer with 3+ years of experience at IEE as a company developer) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 667 Tm (and IT support professional. Develops web applications with React, Next.js, TypeScript,) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 652 Tm (Supabase and PostgreSQL, with growing specialization in Java and Spring Boot backend.) Tj ET
+0.83 0.88 0.91 RG 0.65 w 48 646 m 547 646 l S
+0.03 0.45 0.56 rg BT /F2 9.6 Tf 1 0 0 1 48 637 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.11 0.16 0.24 rg BT /F2 9.2 Tf 1 0 0 1 48 610 Tm (FULL-STACK DEVELOPER & IT SUPPORT SPECIALIST | IEE) Tj ET
+0.35 0.40 0.47 rg BT /F1 8.2 Tf 1 0 0 1 48 593 Tm (Instituto Evolutivo de Educacao | July 2023 - October 2026 | Brazil) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 579 Tm (- Developed and maintained company application features using JavaScript, TypeScript, React and Next.js.) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 564 Tm (- Built responsive interfaces, reused UI components, integrated authentication and data services.) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 549 Tm (- Debugged applications, documented solutions and supported IT, Windows and network operations.) Tj ET
+0.83 0.88 0.91 RG 0.65 w 48 543 m 547 543 l S
+0.03 0.45 0.56 rg BT /F2 9.6 Tf 1 0 0 1 48 534 Tm (TECHNICAL EXPERTISE) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 507 Tm (BACKEND: Java, Spring Boot, REST APIs, SQL, PostgreSQL, Supabase, authentication, webhooks.) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 492 Tm (FRONTEND: TypeScript, JavaScript, React, Next.js, HTML5, CSS3, Tailwind CSS, responsive design.) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 477 Tm (ENGINEERING: Git, GitHub, API integration, testing, debugging, deployment, documentation.) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 462 Tm (AI: LLM fundamentals, generative AI, copilots and AI-assisted development.) Tj ET
+0.83 0.88 0.91 RG 0.65 w 48 456 m 547 456 l S
+0.03 0.45 0.56 rg BT /F2 9.6 Tf 1 0 0 1 48 447 Tm (SELECTED PROJECTS) Tj ET
+0.11 0.16 0.24 rg BT /F2 9.2 Tf 1 0 0 1 48 420 Tm (WJ LOGISTICS | Logistics Management Platform \(In Development\)) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 403 Tm (Java 21 and Spring Boot modular backend spanning fleet, drivers, shipments, tracking, warehouse,) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 388 Tm (customers and identity. Planned full-stack experience: landing page, registration and app workflows.) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 373 Tm (Current work includes persistence, authentication infrastructure and automated testing.) Tj ET
+0.11 0.16 0.24 rg BT /F2 9.2 Tf 1 0 0 1 48 358 Tm (WJRFIN | Multi-Tenant Financial Management SaaS) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 341 Tm (Financial workspace with authentication, company roles, PostgreSQL RLS, transaction management,) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 326 Tm (cash-flow reporting and multi-currency records. Live: https://wjrfin.vercel.app/) Tj ET
+0.11 0.16 0.24 rg BT /F2 9.2 Tf 1 0 0 1 48 311 Tm (NEXORA GAMES | Full-Stack E-Commerce Demo) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 294 Tm (Gaming storefront with catalog, cart, Google login, Stripe test checkout, signed webhooks and orders.) Tj ET
+0.83 0.88 0.91 RG 0.65 w 48 288 m 547 288 l S
+0.03 0.45 0.56 rg BT /F2 9.6 Tf 1 0 0 1 48 279 Tm (EDUCATION & CERTIFICATIONS) Tj ET
+0.11 0.16 0.24 rg BT /F2 9.2 Tf 1 0 0 1 48 252 Tm (BACHELOR'S DEGREE IN INFORMATION SYSTEMS | UDF Centro Universitario | Aug 2026) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 235 Tm (Itau / DIO Java with AI - introductory module \(1h\); DIO Modern AI Fundamentals \(2h\);) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 220 Tm (DIO Chatbots, Copilots and Agents for Studies & Career \(2h\).) Tj ET
+0.83 0.88 0.91 RG 0.65 w 48 214 m 547 214 l S
+0.03 0.45 0.56 rg BT /F2 9.6 Tf 1 0 0 1 48 205 Tm (LANGUAGES & MOBILITY) Tj ET
+0.11 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 178 Tm (Portuguese - Native | Spanish - Fluent | English - Intermediate \(B1\) | Europe relocation) Tj ET
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 7 0 R >>
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
 endobj
 7 0 obj
-<< /Length 3480 >>
-stream
-0.02 0.50 0.59 rg BT /F2 10 Tf 1 0 0 1 50 785 Tm (WILSON JR.  /  ENGINEERING PROJECTS & CREDENTIALS) Tj ET
-0.82 0.87 0.90 RG 0.6 w 50 771 m 545 771 l S
-0.02 0.50 0.59 rg BT /F2 10 Tf 1 0 0 1 50 760 Tm (SELECTED PROJECTS) Tj ET
-0.10 0.16 0.25 rg BT /F2 10 Tf 1 0 0 1 50 732 Tm (WJ LOGISTICS  |  Flagship Java / Spring Boot Logistics Platform) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 709 Tm (A modular logistics management backend designed around fleet, drivers, shipments, tracking,) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 692 Tm (warehouse, customers, maintenance, analytics and identity. The system separates domain,) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 675 Tm (application, infrastructure and API concerns to support maintainable architecture. Work includes) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 658 Tm (persistence infrastructure, token lifecycle features and automated testing, demonstrating) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 641 Tm (business-domain modeling, modular Java design and backend engineering discipline.) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 624 Tm (Stack: Java 21, Spring Boot, Maven, persistence, authentication and unit testing.) Tj ET
-0.10 0.16 0.25 rg BT /F2 10 Tf 1 0 0 1 50 607 Tm (WJRFIN  |  Multi-Tenant Financial Management SaaS) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 584 Tm (Built a multi-company financial application with role-based permissions, Supabase Auth,) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 567 Tm (PostgreSQL Row Level Security, transactions, cash-flow reporting and multi-currency records.) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 550 Tm (Live application: https://wjrfin.vercel.app/) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 533 Tm (Code: github.com/wilsonjr-create/WJRFIN) Tj ET
-0.10 0.16 0.25 rg BT /F2 10 Tf 1 0 0 1 50 516 Tm (NEXORA GAMES  |  Full-Stack E-Commerce Demo) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 493 Tm (Developed a gaming storefront with catalog, cart, Google login, Stripe test checkout,) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 476 Tm (signed webhooks and purchase history. Demo only; no real game-key delivery.) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 459 Tm (Live demo: https://nexora-games-zeta.vercel.app/) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 442 Tm (Code: github.com/wilsonjr-create/NEXORA-GAMES) Tj ET
-0.82 0.87 0.90 RG 0.6 w 50 436 m 545 436 l S
-0.02 0.50 0.59 rg BT /F2 10 Tf 1 0 0 1 50 425 Tm (EDUCATION) Tj ET
-0.10 0.16 0.25 rg BT /F2 10 Tf 1 0 0 1 50 397 Tm (Bachelor's Degree in Information Systems  |  UDF Centro Universitario) Tj ET
-0.35 0.42 0.49 rg BT /F1 8 Tf 1 0 0 1 50 374 Tm (July 2022 - August 2026  |  Completed) Tj ET
-0.82 0.87 0.90 RG 0.6 w 50 368 m 545 368 l S
-0.02 0.50 0.59 rg BT /F2 10 Tf 1 0 0 1 50 357 Tm (CERTIFICATIONS & CONTINUING EDUCATION) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 329 Tm (Itau / DIO - Java with Artificial Intelligence Bootcamp: Introductory Module \(1 hour\), 2026.) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 312 Tm (DIO - Modern AI Fundamentals: ML, LLMs, Generative AI & Agents \(2 hours\), 2026.) Tj ET
-0.10 0.16 0.25 rg BT /F1 9 Tf 1 0 0 1 50 295 Tm (DIO - AI for Studies & Career: Chatbots, Copilots & Agents \(2 hours\), 2026.) Tj ET
-0.82 0.87 0.90 RG 0.5 w 50 38 m 545 38 l S
-0.35 0.42 0.49 rg BT /F1 7 Tf 1 0 0 1 50 24 Tm (WILSON JR. | SOFTWARE ENGINEERING) Tj ET
-0.35 0.42 0.49 rg BT /F1 7 Tf 1 0 0 1 535 24 Tm (2) Tj ET
-endstream
-endobj
-8 0 obj
-<< /Type /Pages /Count 2 /Kids [4 0 R 6 0 R] >>
-endobj
-9 0 obj
-<< /Type /Catalog /Pages 8 0 R >>
+<< /Type /Catalog /Pages 6 0 R >>
 endobj
 xref
-0 10
+0 8
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
-0000000219 00000 n 
-0000000355 00000 n 
-0000003944 00000 n 
-0000004080 00000 n 
-0000007611 00000 n 
-0000007674 00000 n 
+0000000206 00000 n 
+0000000342 00000 n 
+0000005118 00000 n 
+0000005175 00000 n 
 trailer
-<< /Size 10 /Root 9 0 R /Info 3 0 R >>
+<< /Size 8 /Root 7 0 R /Info 3 0 R >>
 startxref
-7723
+5224
 %%EOF
