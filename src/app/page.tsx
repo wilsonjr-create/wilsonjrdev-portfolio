@@ -1,7 +1,7 @@
 const skills = [
-  { title: "Backend & Architecture", items: ["Java", "Spring Boot", "REST APIs", "SQL", "PostgreSQL", "Supabase", "Authentication"] },
-  { title: "Frontend Engineering", items: ["TypeScript", "JavaScript", "React", "Next.js", "HTML5", "CSS3", "Tailwind CSS"] },
-  { title: "Workflow & AI", items: ["Git", "GitHub", "Debugging", "Deployment", "AI Tools", "LLMs", "Generative AI"] },
+  { title: "Backend Engineering", items: ["Java", "Spring Boot", "RESTful API Design", "SQL", "PostgreSQL", "Supabase", "Authentication", "Authorization", "Data Modeling"] },
+  { title: "Frontend & Product Development", items: ["TypeScript", "JavaScript", "React", "Next.js", "HTML5", "CSS3", "Tailwind CSS", "Responsive Design", "Reusable Components", "UI Integration"] },
+  { title: "Software Delivery & AI", items: ["Git", "GitHub", "API Integration", "Webhooks", "Debugging", "Deployment", "Technical Troubleshooting", "AI-Assisted Development", "LLM Fundamentals", "Generative AI"] },
 ];
 
 const credentials = [
@@ -15,7 +15,7 @@ const projects = [
     index: "01", name: "WJRFIN", category: "Multi-tenant financial SaaS",
     description: "A multi-company financial management platform built around data isolation, role-based access and clear financial insight. Features authentication, PostgreSQL row-level security, dashboards, cash-flow reporting and multi-currency records with historical exchange rates.",
     tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "RLS"],
-    image: "/images/wjrfin/dashboard.png", alt: "WJRFIN financial dashboard", code: "https://github.com/wilsonjr-create/WJRFIN", live: "",
+    image: "/images/wjrfin/dashboard.png", alt: "WJRFIN financial dashboard", code: "https://github.com/wilsonjr-create/WJRFIN", live: "https://wjrfin.vercel.app/",
     note: "Portfolio demonstration project — not a banking service.",
   },
   {
@@ -58,14 +58,14 @@ export default function Home() {
             I&apos;m <strong className="font-semibold text-white">Wilson Jr.</strong>, a Full-Stack Software Developer building thoughtful, reliable products across frontend, backend and data.
           </p>
           <p className="mt-4 max-w-xl text-sm leading-7 text-slate-500">
-            Java & Spring Boot · React & Next.js · TypeScript · PostgreSQL · AI-assisted development
+            Java & Spring Boot · React & Next.js · TypeScript · PostgreSQL · API integration · AI-assisted development
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <a className="btn-primary" href="#work">Explore selected work <span aria-hidden="true">↗</span></a>
             <a className="btn-outline" href="/cv/Wilson_Jr_CV.pdf" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a>
           </div>
           <div className="mt-14 flex flex-wrap gap-x-10 gap-y-6 border-t border-white/10 pt-7">
-            <div><p className="text-3xl font-semibold tracking-tight">3<span className="text-cyan-400">+</span></p><p className="mt-1 text-xs uppercase tracking-widest text-slate-500">Years in IT & development</p></div>
+            <div><p className="text-3xl font-semibold tracking-tight">3<span className="text-cyan-400">+</span></p><p className="mt-1 text-xs uppercase tracking-widest text-slate-500">Years as developer & IT support</p></div>
             <div><p className="text-3xl font-semibold tracking-tight">Full<span className="text-cyan-400">-</span>stack</p><p className="mt-1 text-xs uppercase tracking-widest text-slate-500">Product-oriented engineering</p></div>
           </div>
         </div>
@@ -89,7 +89,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl gap-12 px-6 py-24 lg:grid-cols-[.55fr_1fr] lg:px-10">
           <div><p className="kicker">01 / ABOUT ME</p><h2 className="section-title mt-5">Built on curiosity.<br/><span className="muted-title">Driven by impact.</span></h2></div>
           <div className="space-y-5 text-base leading-8 text-slate-400">
-            <p>With three years of professional experience at <strong className="text-slate-200">IEE — Instituto Evolutivo de Educação</strong>, I combine full-stack web development with hands-on IT support, troubleshooting and a practical understanding of how people use technology.</p>
+            <p>With three years of professional experience at <strong className="text-slate-200">IEE — Instituto Evolutivo de Educação</strong>, I developed and maintained company web applications while also handling hands-on technical support and troubleshooting. This combination sharpened both my software engineering and real-world problem-solving skills.</p>
             <p>I hold a <strong className="text-slate-200">Bachelor&apos;s Degree in Information Systems from UDF Centro Universitário</strong>. My work spans modern web interfaces, APIs, database-backed features and secure application workflows. I&apos;m also expanding my Java and Spring Boot backend expertise and exploring how AI tools improve the development process.</p>
             <p>I value clear architecture, deliberate design and solutions that serve real needs — from the first interface to the data layer behind it.</p>
             <div className="flex flex-wrap gap-2 pt-3">
@@ -118,7 +118,7 @@ export default function Home() {
                 <div className="mt-6 flex flex-wrap gap-2">{project.tags.map(t => <span className="pill" key={t}>{t}</span>)}</div>
                 <p className="mt-5 text-xs text-slate-500">{project.note}</p>
                 <div className="mt-8 flex flex-wrap gap-5 text-sm font-semibold">
-                  {project.live && <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:text-white">Live demo ↗</a>}
+                  {project.live && <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:text-white">Launch application ↗</a>}
                   <a href={project.code} target="_blank" rel="noopener noreferrer" className="text-slate-200 hover:text-cyan-300">View source code ↗</a>
                 </div>
               </div>
@@ -137,7 +137,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl gap-12 px-6 py-24 lg:grid-cols-[.65fr_1fr] lg:px-10">
           <div><p className="kicker">03 / EXPERIENCE & EDUCATION</p><h2 className="section-title mt-5">Real-world<br/><span className="muted-title">experience.</span></h2></div>
           <div className="space-y-7">
-            <article className="timeline-item"><div className="flex flex-wrap justify-between gap-2"><h3 className="text-xl font-semibold">Full-Stack Development & IT Support</h3><span className="text-xs text-cyan-300">2023 — 2026</span></div><p className="mt-2 text-sm text-slate-400">IEE — Instituto Evolutivo de Educação · Brazil</p><p className="mt-4 text-sm leading-7 text-slate-400">Developed and maintained web application features and responsive interfaces; worked with application data, authentication and integrations; troubleshot software and day-to-day technical issues while supporting users and IT operations.</p></article>
+            <article className="timeline-item"><div className="flex flex-wrap justify-between gap-2"><h3 className="text-xl font-semibold">Full-Stack Developer & IT Support Specialist</h3><span className="text-xs text-cyan-300">2023 — 2026</span></div><p className="mt-2 text-sm text-slate-400">IEE — Instituto Evolutivo de Educação · Brazil</p><p className="mt-4 text-sm leading-7 text-slate-400">Worked as a developer for the company, building and maintaining web application features, responsive interfaces and reusable components with JavaScript, TypeScript, React and Next.js. Integrated application data, authentication and backend services using Supabase and PostgreSQL. Alongside development, diagnosed technical issues, resolved software problems and provided practical support for the organization’s day-to-day IT operations.</p></article>
             <article className="timeline-item"><h3 className="text-xl font-semibold">Bachelor&apos;s Degree in Information Systems</h3><p className="mt-2 text-sm text-slate-400">UDF Centro Universitário · 2022 — 2026</p><p className="mt-4 text-sm leading-7 text-slate-400">Academic foundation in information systems, software development and technology-driven problem solving.</p></article>
           </div>
         </div>
