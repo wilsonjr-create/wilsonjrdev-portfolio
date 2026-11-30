@@ -62,7 +62,7 @@ export default function Home() {
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <a className="btn-primary" href="#work">Explore selected work <span aria-hidden="true">↗</span></a>
-            <a className="btn-outline" href="/cv/Wilson_Jr_CV.pdf" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a>
+            <a className="btn-outline" href="/cv/Wilson_Jr_CV.pdf" download="Wilson_Jr_CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
           </div>
           <div className="mt-14 flex flex-wrap gap-x-10 gap-y-6 border-t border-white/10 pt-7">
             <div><p className="text-3xl font-semibold tracking-tight">3<span className="text-cyan-400">+</span></p><p className="mt-1 text-xs uppercase tracking-widest text-slate-500">Years as developer & IT support</p></div>
