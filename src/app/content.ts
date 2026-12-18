@@ -10,13 +10,13 @@ type Copy = {
   nav: string[];
   open: string; location: string; role: string; intro: string;
   workCta: string; cv: string; cvIreland: string; experienceMetric: string; stackMetric: string;
-  workTitle: string; workDescription: string; featured: string;
+  workTitle: string; featured: string;
   demo: string; source: string; evidence: string; expand: string; close: string;
   logisticsCategory: string; logisticsDescription: string; logisticsNote: string;
   logisticsFacts: [string, string][];
   logisticsScreens: string[]; financeCategory: string; financeDescription: string;
   financeNote: string; financeScreens: string[];
-  expertiseTitle: string; expertiseDescription: string; skillGroups: string[];
+  expertiseTitle: string; skillGroups: string[];
   aboutTitle: string; aboutDescription: string; languages: string[];
   experienceTitle: string; job: string; jobDescription: string;
   education: string; educationDescription: string; postgraduate: string; postgraduateDescription: string; completed: string; jobDates: string; educationDates: string;
@@ -30,10 +30,10 @@ export const copy: Record<Language, Copy> = {
     open: "Open to global opportunities",
     location: "Brasília, Brazil",
     role: "Full Stack Developer",
-    intro: "I build complete software products — from reliable APIs and data architecture to intuitive interfaces. My focus is Java, Spring Boot and modern TypeScript development.",
+    intro: "I develop web applications with Java, Spring Boot, React and TypeScript, from backend APIs and databases to frontend interfaces.",
     workCta: "Explore projects", cv: "Download CV", cvIreland: "Ireland CV",
     experienceMetric: "Years in development & IT", stackMetric: "Backend to frontend",
-    workTitle: "Selected engineering projects", workDescription: "Real implementations, interactive demos and documented technical decisions.", featured: "Flagship project",
+    workTitle: "Selected projects", featured: "Flagship project",
     demo: "Launch demo", source: "Source code", evidence: "Engineering documentation", expand: "View full image", close: "Close image",
     logisticsCategory: "Logistics operations platform",
     logisticsDescription: "A transport control tower for fleet coordination, delivery execution, interactive route tracking and operational analytics. Designed with a Java microservice architecture and a React interface.",
@@ -44,7 +44,7 @@ export const copy: Record<Language, Copy> = {
     financeDescription: "Multi-company financial management with PostgreSQL row-level security, role-based access, cash flow, contacts and transaction management. Server-side currency conversion preserves original amounts and historical exchange rates.",
     financeNote: "Portfolio demonstration project, not a banking service.",
     financeScreens: ["Dashboard", "Cash flow", "Transactions"],
-    expertiseTitle: "Technical expertise", expertiseDescription: "The technologies I use to design, build, test and deliver full-stack software.",
+    expertiseTitle: "Technical expertise",
     skillGroups: ["Backend & data", "Frontend & product", "Infrastructure & quality"],
     aboutTitle: "About me",
     aboutDescription: "I’m a software developer based in Brasília with over three years of professional experience at IEE — Instituto Evolutivo de Educação. I hold a Bachelor’s degree in Information Systems from Faculdade Apogeu and have completed a postgraduate specialisation in Artificial Intelligence. I combine software engineering, practical IT support and an interest in intelligent systems to build reliable applications.",
@@ -72,10 +72,10 @@ export const copy: Record<Language, Copy> = {
     nav: ["Projetos", "Tecnologias", "Experiência", "Contato"],
     open: "Aberto a oportunidades internacionais", location: "Brasília, Brasil",
     role: "Desenvolvedor Full Stack",
-    intro: "Desenvolvo produtos de software completos — de APIs confiáveis e arquitetura de dados a interfaces intuitivas. Meu foco é Java, Spring Boot e desenvolvimento moderno com TypeScript.",
+    intro: "Desenvolvo aplicações web com Java, Spring Boot, React e TypeScript, das APIs e bancos de dados às interfaces frontend.",
     workCta: "Explorar projetos", cv: "Baixar currículo", cvIreland: "CV para Irlanda",
     experienceMetric: "Anos em desenvolvimento e TI", stackMetric: "Do backend ao frontend",
-    workTitle: "Projetos de engenharia", workDescription: "Implementações reais, demonstrações interativas e decisões técnicas documentadas.", featured: "Projeto principal",
+    workTitle: "Projetos", featured: "Projeto principal",
     demo: "Abrir demonstração", source: "Código-fonte", evidence: "Documentação técnica", expand: "Ampliar imagem", close: "Fechar imagem",
     logisticsCategory: "Plataforma de operações logísticas",
     logisticsDescription: "Uma torre de controle de transportes para coordenação de frota, execução de entregas, rastreamento interativo de rotas e análise operacional. Projetada com arquitetura de microsserviços Java e interface React.",
@@ -86,7 +86,7 @@ export const copy: Record<Language, Copy> = {
     financeDescription: "Gestão financeira multiempresa com Row Level Security no PostgreSQL, acesso por função, fluxo de caixa, contatos e transações. A conversão de moedas no servidor preserva valores originais e taxas de câmbio históricas.",
     financeNote: "Projeto demonstrativo de portfólio, não é um serviço bancário.",
     financeScreens: ["Dashboard", "Fluxo de caixa", "Transações"],
-    expertiseTitle: "Competências técnicas", expertiseDescription: "Tecnologias que utilizo para projetar, desenvolver, testar e entregar software full stack.",
+    expertiseTitle: "Competências técnicas",
     skillGroups: ["Backend e dados", "Frontend e produto", "Infraestrutura e qualidade"],
     aboutTitle: "Sobre mim",
     aboutDescription: "Sou desenvolvedor de software em Brasília, com mais de três anos de experiência profissional no IEE — Instituto Evolutivo de Educação. Sou bacharel em Sistemas de Informação pela Faculdade Apogeu e concluí uma pós-graduação em Inteligência Artificial. Combino engenharia de software, experiência prática em suporte de TI e conhecimento em sistemas inteligentes para construir aplicações confiáveis.",
@@ -114,10 +114,10 @@ export const copy: Record<Language, Copy> = {
     nav: ["Proyectos", "Tecnologías", "Experiencia", "Contacto"],
     open: "Abierto a oportunidades internacionales", location: "Brasilia, Brasil",
     role: "Desarrollador Full Stack",
-    intro: "Desarrollo productos de software completos, desde APIs fiables y arquitectura de datos hasta interfaces intuitivas. Mi enfoque es Java, Spring Boot y desarrollo moderno con TypeScript.",
+    intro: "Desarrollo aplicaciones web con Java, Spring Boot, React y TypeScript, desde las API y bases de datos hasta las interfaces frontend.",
     workCta: "Explorar proyectos", cv: "Descargar CV", cvIreland: "CV para Irlanda",
     experienceMetric: "Años en desarrollo y TI", stackMetric: "Del backend al frontend",
-    workTitle: "Proyectos de ingeniería", workDescription: "Implementaciones reales, demostraciones interactivas y decisiones técnicas documentadas.", featured: "Proyecto principal",
+    workTitle: "Proyectos", featured: "Proyecto principal",
     demo: "Abrir demostración", source: "Código fuente", evidence: "Documentación técnica", expand: "Ampliar imagen", close: "Cerrar imagen",
     logisticsCategory: "Plataforma de operaciones logísticas",
     logisticsDescription: "Una torre de control de transporte para coordinar flotas, ejecutar entregas, seguir rutas de manera interactiva y analizar operaciones. Diseñada con una arquitectura de microservicios Java y una interfaz React.",
@@ -128,7 +128,7 @@ export const copy: Record<Language, Copy> = {
     financeDescription: "Gestión financiera multiempresa con Row Level Security en PostgreSQL, acceso por roles, flujo de caja, contactos y transacciones. La conversión de divisas en el servidor conserva los importes originales y los tipos de cambio históricos.",
     financeNote: "Proyecto demostrativo de portafolio, no un servicio bancario.",
     financeScreens: ["Panel", "Flujo de caja", "Transacciones"],
-    expertiseTitle: "Competencias técnicas", expertiseDescription: "Tecnologías que utilizo para diseñar, desarrollar, probar y entregar software full stack.",
+    expertiseTitle: "Competencias técnicas",
     skillGroups: ["Backend y datos", "Frontend y producto", "Infraestructura y calidad"],
     aboutTitle: "Sobre mí",
     aboutDescription: "Soy desarrollador de software en Brasilia, con más de tres años de experiencia profesional en IEE — Instituto Evolutivo de Educação. Soy graduado en Sistemas de Información por Faculdade Apogeu y he finalizado un posgrado en Inteligencia Artificial. Combino ingeniería de software, experiencia práctica en soporte informático y conocimientos en sistemas inteligentes para crear aplicaciones fiables.",

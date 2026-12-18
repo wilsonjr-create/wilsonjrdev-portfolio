@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import FiberField from "./fiber-field";
+import TechnologyStrip, { TechnologyIcon } from "./technology-strip";
 import { copy, credentialsProviders, cvFiles, languages, projects, skillSets, type Language } from "./content";
 
 const headings: Record<Language, string> = {
@@ -101,8 +102,6 @@ export default function Home() {
                 <div className="portrait-inside">
                   <Image src={profile} alt="Wilson Wanderley" fill sizes="(max-width: 650px) 170px, 300px" priority unoptimized />
                 </div>
-                <span className="portrait-orbit orbit-one" aria-hidden="true" />
-                <span className="portrait-orbit orbit-two" aria-hidden="true" />
               </div>
               <div className="identity-text">
                 <p>Wilson Wanderley</p>
@@ -124,15 +123,12 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="hero-stack shell" aria-label="Core technologies">
-            {["Java", "Spring Boot", "TypeScript", "React", "Next.js", "PostgreSQL", "Docker"].map(label => <span key={label}>{label}</span>)}
-          </div>
+          <TechnologyStrip language={language} />
         </section>
 
         <section id="work" className="section shell work-section">
           <div className="section-heading">
             <h2>{t.workTitle}</h2>
-            <p>{t.workDescription}</p>
           </div>
           <div className="projects">
             {projects.map(project => (
@@ -159,11 +155,11 @@ export default function Home() {
 
         <section id="stack" className="section expertise-section">
           <div className="shell">
-            <div className="section-heading"><h2>{t.expertiseTitle}</h2><p>{t.expertiseDescription}</p></div>
+            <div className="section-heading"><h2>{t.expertiseTitle}</h2></div>
             <div className="skill-grid">
               {skillSets.map((items, i) => <article key={i} className="skill-panel">
                 <div className="skill-top"><span className="skill-symbol" aria-hidden="true">{["{ }", "</>", "▦"][i]}</span><h3>{t.skillGroups[i]}</h3></div>
-                <div className="tags">{items.map(item => <span key={item}>{item}</span>)}</div>
+                <div className="tags skill-tags">{items.map(item => <span key={item}><TechnologyIcon name={item} />{item}</span>)}</div>
               </article>)}
             </div>
           </div>
