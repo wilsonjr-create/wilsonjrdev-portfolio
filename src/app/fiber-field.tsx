@@ -45,11 +45,14 @@ export default function FiberField() {
     let ty = 0;
     let raf = 0;
     let last = 0;
+    let scrollBend = 0;
     let visible = true;
     const resize = () => {
       w = canvas.clientWidth;
       h = canvas.clientHeight;
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.75);
+      // A fixed viewport buffer keeps rendering cost independent of the page length.
+      const pixelBudget = 2_600_000;
+      const dpr = Math.min(window.devicePixelRatio || 1, w < 650 ? 1.25 : 1.75, Math.sqrt(pixelBudget / Math.max(1, w * h)));
       canvas.width = Math.max(1, Math.round(w * dpr));
       canvas.height = Math.max(1, Math.round(h * dpr));
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -61,7 +64,7 @@ export default function FiberField() {
       const drift = motion.matches ? 0 : Math.sin(seconds * .19 + f.variation * 8) * h * .009;
       const x0 = -w * .18, y0 = h * (.89 + f.offset * .37);
       const x1 = w * .28, y1 = h * (1.02 + f.offset * .10 + f.bend);
-      const x2 = w * .54 + px * 34, y2 = h * (.03 + f.offset * .20) + py * 36;
+      const x2 = w * .54 + px * 34, y2 = h * (.03 + f.offset * .20 + scrollBend * .14) + py * 36;
       const x3 = w * 1.10, y3 = h * (.22 + f.offset * .49 + f.bend * .2);
       return {
         x: s*s*s*x0 + 3*s*s*t*x1 + 3*s*t*t*x2 + t*t*t*x3,
@@ -72,6 +75,8 @@ export default function FiberField() {
       ctx.clearRect(0, 0, w, h);
       px += (tx - px) * .055;
       py += (ty - py) * .055;
+      const targetBend = motion.matches ? 0 : Math.sin(window.scrollY / Math.max(h, 1) * .55);
+      scrollBend += (targetBend - scrollBend) * .045;
       const seconds = motion.matches ? 0 : now / 1000;
       const count = w < 650 ? 48 : fibers.length;
       const gradient = ctx.createLinearGradient(0, h * .7, w, h * .15);
@@ -117,7 +122,7 @@ export default function FiberField() {
     }
     const tick = (now: number) => {
       if (!visible || document.hidden || motion.matches) { raf = 0; return; }
-      if (now - last >= 25) { draw(now); last = now; }
+      if (now - last >= (w < 650 ? 40 : 25)) { draw(now); last = now; }
       raf = requestAnimationFrame(tick);
     };
     const start = () => {

@@ -73,6 +73,7 @@ export default function Home() {
 
   return (
     <>
+      <FiberField />
       <a href="#work" className="skip-link">{t.workCta}</a>
       <header className="site-header">
         <nav className="nav-shell" aria-label="Primary navigation">
@@ -93,8 +94,6 @@ export default function Home() {
 
       <main>
         <section className="hero" id="top">
-          <FiberField />
-          <div className="hero-veil" aria-hidden="true" />
           <div className="hero-inner shell">
             <div className="identity">
               <div className="portrait">

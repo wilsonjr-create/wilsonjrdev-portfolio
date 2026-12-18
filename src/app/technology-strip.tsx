@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import type { Language } from "./content";
 
 const technologies = [
@@ -13,9 +13,9 @@ const technologies = [
 ] as const;
 
 const labels = {
-  en: { title: "Core technologies", pause: "Pause technology strip", play: "Resume technology strip", browse: "Browse technologies with the left and right arrow keys" },
-  pt: { title: "Principais tecnologias", pause: "Pausar tecnologias", play: "Retomar tecnologias", browse: "Explore as tecnologias com as setas esquerda e direita" },
-  es: { title: "Tecnologías principales", pause: "Pausar tecnologías", play: "Reanudar tecnologías", browse: "Explora las tecnologías con las flechas izquierda y derecha" },
+  en: { title: "Core technologies", browse: "Browse technologies with the left and right arrow keys" },
+  pt: { title: "Principais tecnologias", browse: "Explore as tecnologias com as setas esquerda e direita" },
+  es: { title: "Tecnologías principales", browse: "Explora las tecnologías con las flechas izquierda y derecha" },
 };
 
 const SPEED = 34;
@@ -46,7 +46,6 @@ export default function TechnologyStrip({ language }: { language: Language }) {
   const viewportRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const offsetRef = useRef(0);
-  const [paused, setPaused] = useState(false);
 
   useEffect(() => {
     const viewport = viewportRef.current;
@@ -71,7 +70,7 @@ export default function TechnologyStrip({ language }: { language: Language }) {
       offsetRef.current = wrap(offsetRef.current, width);
       track.style.transform = motion.matches ? "none" : `translate3d(${-offsetRef.current}px, 0, 0)`;
     };
-    const canAnimate = () => visible && !document.hidden && !paused && !hovered && !focused && !dragging && !motion.matches && width > 0;
+    const canAnimate = () => visible && !document.hidden && !hovered && !focused && !dragging && !motion.matches && width > 0;
     const tick = (now: number) => {
       raf = 0;
       if (!canAnimate()) return;
@@ -168,7 +167,7 @@ export default function TechnologyStrip({ language }: { language: Language }) {
       if (pointerId !== -1 && viewport.hasPointerCapture(pointerId)) viewport.releasePointerCapture(pointerId);
       delete viewport.dataset.dragging;
     };
-  }, [paused]);
+  }, []);
 
   return (
     <div className="technology-strip shell" role="region" aria-label={t.title}>
@@ -178,11 +177,6 @@ export default function TechnologyStrip({ language }: { language: Language }) {
           <TechnologyList duplicate />
         </div>
       </div>
-      <button type="button" className="technology-toggle" onClick={() => setPaused(value => !value)} aria-label={paused ? t.play : t.pause} title={paused ? t.play : t.pause}>
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
-          {paused ? <path d="M8 5v14l11-7-11-7Z" /> : <><rect x="7" y="5" width="3" height="14" rx="1" /><rect x="14" y="5" width="3" height="14" rx="1" /></>}
-        </svg>
-      </button>
     </div>
   );
 }
