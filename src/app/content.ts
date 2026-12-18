@@ -170,6 +170,7 @@ export const projects = [
       "/images/logistics/operations-overview.jpg",
       "/images/logistics/driver-analysis.jpg",
     ],
+    devicePreviews: { tablet: "/images/logistics/tablet.webp", phone: "/images/logistics/phone.webp" },
     stack: ["Java 25", "Spring Boot 4", "React", "TypeScript", "PostgreSQL", "Docker", "Prometheus", "Grafana"],
   },
   {
@@ -178,6 +179,7 @@ export const projects = [
     repository: "https://github.com/wilsonjr-create/WJRFIN",
     documentation: null,
     pictures: ["/images/wjrfin/dashboard.png", "/images/wjrfin/cash-flow.png", "/images/wjrfin/transactions.png"],
+    devicePreviews: { tablet: "/images/wjrfin/tablet.webp", phone: "/images/wjrfin/phone.webp" },
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "RLS"],
   },
 ];

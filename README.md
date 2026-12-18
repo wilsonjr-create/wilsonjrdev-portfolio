@@ -9,7 +9,7 @@ Personal software engineering portfolio with English, Portuguese and Spanish int
 - **WJ Logistics** — Java / Spring Boot logistics platform and interactive public demonstration.
 - **WJRFIN** — multi-tenant financial management demonstration built with Next.js and PostgreSQL.
 
-Project descriptions distinguish demonstration environments from locally validated infrastructure. Screenshots are taken from the respective projects.
+Project descriptions distinguish demonstration environments from locally validated infrastructure. Desktop screenshots come from the respective projects. The tablet and mobile previews show the original frontends rendered locally at 820 × 1180 and 390 × 844 with fictional test data; no production account or backend was used to create these previews. Each device can be expanded independently.
 
 ## Development
 
@@ -30,7 +30,9 @@ npm run build
 ## Structure
 
 - `src/app/content.ts` — localized portfolio content and project configuration.
-- `src/app/page.tsx` — responsive portfolio and accessible image galleries.
+- `src/app/page.tsx` — responsive portfolio layout.
+- `src/app/project-gallery.tsx` — three-device project previews, desktop gallery tabs and accessible image dialogs.
+- `src/app/contact-section.tsx` — localized email, copy-to-clipboard and direct social links.
 - `src/app/fiber-field.tsx` — viewport-sized optical-fiber canvas background across the entire site, with pointer and scroll parallax; respects reduced-motion preferences and pauses when not visible.
 - `src/app/technology-strip.tsx` — frame-based TypeScript animation, pointer dragging, keyboard navigation, hover/focus pausing and reduced-motion support.
 - `src/app/globals.css` — visual system and responsive layout.

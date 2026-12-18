@@ -1,9 +1,11 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import FiberField from "./fiber-field";
 import TechnologyStrip, { TechnologyIcon } from "./technology-strip";
+import ProjectGallery from "./project-gallery";
+import ContactSection from "./contact-section";
 import { copy, credentialsProviders, cvFiles, languages, projects, skillSets, type Language } from "./content";
 
 const headings: Record<Language, string> = {
@@ -13,52 +15,6 @@ const headings: Record<Language, string> = {
 };
 const navigationIds = ["work", "stack", "experience", "contact"];
 const profile = "/images/wilson-profile.png";
-
-function ProjectGallery({ project, labels, expand, close }: {
-  project: (typeof projects)[number];
-  labels: string[];
-  expand: string;
-  close: string;
-}) {
-  const [active, setActive] = useState(0);
-  const dialog = useRef<HTMLDialogElement>(null);
-  const trigger = useRef<HTMLButtonElement>(null);
-  return (
-    <div className="project-gallery">
-      <div className="gallery-toolbar">
-        <div className="window-dots" aria-hidden="true"><i /><i /><i /></div>
-        <span>{new URL(project.live).hostname}</span>
-        <span className="gallery-status" aria-hidden="true">↗</span>
-      </div>
-      <button
-        ref={trigger}
-        className="gallery-image"
-        type="button"
-        aria-label={`${expand}: ${project.name} — ${labels[active]}`}
-        onClick={() => dialog.current?.showModal()}
-      >
-        <Image src={project.pictures[active]} alt={`${project.name} — ${labels[active]}`} fill sizes="(max-width: 900px) 100vw, 58vw" unoptimized />
-        <span className="image-expand" aria-hidden="true">⤢</span>
-      </button>
-      <div className="gallery-tabs">
-        {labels.map((label, i) => (
-          <button key={project.pictures[i]} type="button" className={i === active ? "gallery-tab selected" : "gallery-tab"} aria-pressed={i === active} onClick={() => setActive(i)}>
-            {label}
-          </button>
-        ))}
-      </div>
-      <dialog ref={dialog} className="image-dialog" onClose={() => trigger.current?.focus()} onClick={(e) => { if (e.target === e.currentTarget) dialog.current?.close(); }}>
-        <div className="dialog-inner">
-          <div className="dialog-heading">
-            <strong>{project.name} · {labels[active]}</strong>
-            <button type="button" autoFocus onClick={() => dialog.current?.close()} aria-label={close}>×</button>
-          </div>
-          <Image src={project.pictures[active]} alt={`${project.name} — ${labels[active]}`} width={1348} height={926} unoptimized />
-        </div>
-      </dialog>
-    </div>
-  );
-}
 
 function ExternalLink({ href, children, className = "" }: { href: string; children: React.ReactNode; className?: string }) {
   return <a href={href} target="_blank" rel="noopener noreferrer" className={className}>{children}<span aria-hidden="true">↗</span></a>;
@@ -132,19 +88,27 @@ export default function Home() {
           <div className="projects">
             {projects.map(project => (
               <article id={project.id} key={project.id} className={`project ${project.flagship ? "flagship" : ""}`}>
-                <ProjectGallery project={project} labels={project.flagship ? t.logisticsScreens : t.financeScreens} expand={t.expand} close={t.close} />
-                <div className="project-content">
-                  {project.flagship && <div className="project-label"><span className="status-light" />{t.featured}</div>}
-                  <p className="project-category">{project.flagship ? t.logisticsCategory : t.financeCategory}</p>
-                  <h3>{project.name}</h3>
-                  <p className="project-description">{project.flagship ? t.logisticsDescription : t.financeDescription}</p>
-                  {project.flagship && <dl className="project-facts">{t.logisticsFacts.map(([value, label]) => <div key={label}><dt>{value}</dt><dd>{label}</dd></div>)}</dl>}
-                  <div className="tags">{project.stack.map(item => <span key={item}>{item}</span>)}</div>
-                  <p className="project-note">{project.flagship ? t.logisticsNote : t.financeNote}</p>
+                <div className="project-header">
+                  <div>
+                    {project.flagship && <div className="project-label"><span className="status-light" />{t.featured}</div>}
+                    <h3>{project.name}</h3>
+                    <p className="project-category">{project.flagship ? t.logisticsCategory : t.financeCategory}</p>
+                  </div>
                   <div className="project-links">
                     <ExternalLink className="button primary compact" href={project.live}>{t.demo}</ExternalLink>
                     <ExternalLink className="button secondary compact" href={project.repository}>{t.source}</ExternalLink>
                     {project.documentation && <ExternalLink className="inline-link" href={project.documentation}>{t.evidence}</ExternalLink>}
+                  </div>
+                </div>
+                <ProjectGallery project={project} labels={project.flagship ? t.logisticsScreens : t.financeScreens} expand={t.expand} close={t.close} language={language} />
+                <div className="project-content">
+                  <div>
+                    <p className="project-description">{project.flagship ? t.logisticsDescription : t.financeDescription}</p>
+                    <div className="tags">{project.stack.map(item => <span key={item}>{item}</span>)}</div>
+                  </div>
+                  <div>
+                    {project.flagship && <dl className="project-facts">{t.logisticsFacts.map(([value, label]) => <div key={label}><dt>{value}</dt><dd>{label}</dd></div>)}</dl>}
+                    <p className="project-note">{project.flagship ? t.logisticsNote : t.financeNote}</p>
                   </div>
                 </div>
               </article>
@@ -193,23 +157,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer id="contact">
-        <div className="shell footer-shell">
-          <div className="contact-panel">
-            <div><h2>{t.contactTitle}</h2><p>{t.contactDescription}</p></div>
-            <a className="button primary" href="mailto:fluwnense45@gmail.com">{t.email}<span aria-hidden="true">↗</span></a>
-          </div>
-          <div className="footer-row">
-            <a href="#top" className="footer-brand"><span className="brand-logo">WJ<span>.</span></span><span>© 2026 Wilson Wanderley<br />{t.footer}</span></a>
-            <div className="social-links">
-              <ExternalLink href="https://github.com/wilsonjr-create">GitHub</ExternalLink>
-              <ExternalLink href="https://www.linkedin.com/in/wilsonjr99/">LinkedIn</ExternalLink>
-              <ExternalLink href="https://wa.me/5561999593358">WhatsApp</ExternalLink>
-              <a href="mailto:fluwnense45@gmail.com">Email<span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <ContactSection language={language} />
     </>
   );
 }
