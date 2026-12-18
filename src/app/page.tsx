@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import FiberField from "./fiber-field";
-import { copy, credentialsProviders, languages, projects, skillSets, type Language } from "./content";
+import { copy, credentialsProviders, cvFiles, languages, projects, skillSets, type Language } from "./content";
 
 const headings: Record<Language, string> = {
   en: "Software Engineer.",
@@ -115,7 +115,8 @@ export default function Home() {
               <p className="hero-intro">{t.intro}</p>
               <div className="hero-actions">
                 <a className="button primary" href="#work">{t.workCta}<span aria-hidden="true">↘</span></a>
-                <a className="button secondary" href="/cv/Wilson_Jr_CV.pdf" download>{t.cv}<span aria-hidden="true">↓</span></a>
+                <a className="button secondary" href={cvFiles[language]} download>{t.cv}<span aria-hidden="true">↓</span></a>
+                <a className="inline-link" href="/cv/Wilson_Ireland_CV.pdf" download>{t.cvIreland}<span aria-hidden="true">↓</span></a>
               </div>
               <div className="hero-metrics">
                 <div><strong>3+</strong><span>{t.experienceMetric}</span></div>
@@ -177,8 +178,9 @@ export default function Home() {
           <div className="experience-content">
             <h2>{t.experienceTitle}</h2>
             <div className="timeline">
-              <article><p className="dates">2023 — 2026</p><h3>{t.job}</h3><p className="institution">IEE — Instituto Evolutivo de Educação</p><p>{t.jobDescription}</p></article>
-              <article><p className="dates">2022 — 2026</p><h3>{t.education}</h3><p className="institution">UDF Centro Universitário</p><p>{t.educationDescription}</p></article>
+              <article><p className="dates">{t.jobDates}</p><h3>{t.job}</h3><p className="institution">IEE — Instituto Evolutivo de Educação</p><p>{t.jobDescription}</p></article>
+              <article><p className="dates">{t.completed}</p><h3>{t.postgraduate}</h3><p>{t.postgraduateDescription}</p></article>
+              <article><p className="dates">{t.educationDates}</p><h3>{t.education}</h3><p className="institution">Faculdade Apogeu</p><p>{t.educationDescription}</p></article>
             </div>
           </div>
         </section>

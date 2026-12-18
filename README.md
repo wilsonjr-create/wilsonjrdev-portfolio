@@ -34,6 +34,6 @@ npm run build
 - `src/app/fiber-field.tsx` — original optical-fiber canvas animation; respects reduced-motion preferences and pauses when not visible.
 - `src/app/globals.css` — visual system and responsive layout.
 - `public/images` — real profile and project screenshots.
-- `public/cv` — downloadable professional CV.
+- `public/cv` — current English and Spanish Europass-style CVs, a Portuguese CV and an Ireland-specific CV.
 
 Deployed on Vercel.
