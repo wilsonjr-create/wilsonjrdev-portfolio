@@ -18,13 +18,6 @@ const projects = [
     image: "/images/wjrfin/dashboard.png", alt: "WJRFIN financial dashboard", code: "https://github.com/wilsonjr-create/WJRFIN", live: "https://wjrfin.vercel.app/",
     note: "Portfolio demonstration project — not a banking service.",
   },
-  {
-    index: "02", name: "NEXORA GAMES", category: "Full-stack e-commerce experience",
-    description: "A gaming storefront that connects a responsive shopping experience with accounts, product discovery, cart state and order history. Integrates Google authentication, a PostgreSQL-backed application and Stripe test-mode checkout with signed webhooks.",
-    tags: ["Next.js", "React", "TypeScript", "Supabase", "Stripe"],
-    image: "/images/nexora-storefront.png", alt: "NEXORA GAMES storefront", code: "https://github.com/wilsonjr-create/NEXORA-GAMES", live: "https://nexora-games-zeta.vercel.app/",
-    note: "Demo only: test payments, no real game-key delivery.",
-  },
 ];
 
 export default function Home() {
