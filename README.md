@@ -7,9 +7,9 @@ Personal software engineering portfolio with English, Portuguese and Spanish int
 ## Featured projects
 
 - **WJ Logistics** — Java / Spring Boot logistics platform and interactive public demonstration.
-- **WJRFIN** — multi-tenant financial management demonstration built with Next.js and PostgreSQL.
+- **Wilson Comando** — Java / Spring Boot institutional management platform, Next.js interface, PostgreSQL persistence and optional local AI. The anonymized source is public; 462 local checks passed. No externally hosted demo is provided.
 
-Project descriptions distinguish demonstration environments from locally validated infrastructure. Desktop screenshots come from the respective projects. The tablet and mobile previews show the original frontends rendered locally at 820 × 1180 and 390 × 844 with fictional test data; no production account or backend was used to create these previews. Each device can be expanded independently.
+Project descriptions distinguish demonstration environments from locally validated infrastructure. The project screenshots show their original frontends. WJ Logistics device previews were rendered locally at 820 × 1180 and 390 × 844 with fictional data. Wilson Comando screenshots were captured from the isolated public demo with an empty database at desktop (1904 × 909), tablet (565 × 813) and mobile (377 × 817) dimensions. No institutional or production account or records are shown. Each device can be expanded independently.
 
 ## Development
 

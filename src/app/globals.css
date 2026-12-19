@@ -107,9 +107,11 @@ main, footer { position: relative; z-index: 1; }
 .window-dots i:first-child { background: #94afcb; }
 .device-browser-expand { line-height: 1; font-size: 16px; color: #9dc8ff; }
 .device-desktop-screen { position: relative; aspect-ratio: 1348 / 926; width: 100%; background: #07101c; }
-.finance-gallery .device-stage { aspect-ratio: 2.12; }
-.finance-gallery .device-desktop-screen { aspect-ratio: 1905 / 938; }
-.finance-gallery .desktop-device { top: 7%; }
+.comando-gallery .device-stage { aspect-ratio: 2.12; }
+.comando-gallery .device-desktop-screen { aspect-ratio: 1904 / 909; }
+.comando-gallery .desktop-device { top: 7%; }
+.comando-gallery .device-tablet-screen { aspect-ratio: 565 / 813; }
+.comando-gallery .device-phone-screen { aspect-ratio: 377 / 817; }
 .device-desktop-screen img, .device-tablet-screen img, .device-phone-screen img { object-fit: contain; object-position: center top; }
 .tablet-device { bottom: 2.4%; left: 1%; width: 26%; padding: 1.15%; border-radius: clamp(10px, 1.55vw, 22px); z-index: 2; border: 1px solid #778596; background: #10141c; }
 .device-tablet-screen { position: relative; width: 100%; aspect-ratio: 820 / 1180; border-radius: clamp(5px, .62vw, 9px); overflow: hidden; background: #090e16; }
@@ -253,10 +255,10 @@ footer { background: #050a1538; border-top: 1px solid var(--line); }
   .project-content { padding: 0 3px 4px; grid-template-columns: 1fr; gap: 15px; }
   .device-gallery { padding: 9px 9px 0; }
   .device-stage { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 13px 15px; align-items: end; justify-items: center; aspect-ratio: auto; padding: 4px 0 15px; }
-  .finance-gallery .device-stage { aspect-ratio: auto; }
+  .comando-gallery .device-stage { aspect-ratio: auto; }
   .device { position: relative; inset: auto; }
   .desktop-device { grid-column: 1/-1; width: 100%; }
-  .finance-gallery .desktop-device { top: auto; }
+  .comando-gallery .desktop-device { top: auto; }
   .tablet-device { width: min(100%, 210px); padding: 6px; justify-self: end; }
   .phone-device { width: min(100%, 116px); padding: 6px 3px 3px; justify-self: start; }
   .device-phone-camera { top: .9%; }

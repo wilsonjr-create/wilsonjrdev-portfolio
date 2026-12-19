@@ -14,8 +14,8 @@ type Copy = {
   demo: string; source: string; evidence: string; expand: string; close: string;
   logisticsCategory: string; logisticsDescription: string; logisticsNote: string;
   logisticsFacts: [string, string][];
-  logisticsScreens: string[]; financeCategory: string; financeDescription: string;
-  financeNote: string; financeScreens: string[];
+  logisticsScreens: string[]; comandoCategory: string; comandoDescription: string;
+  comandoNote: string; comandoScreens: string[]; comandoFacts: [string, string][];
   expertiseTitle: string; skillGroups: string[];
   aboutTitle: string; aboutDescription: string; languages: string[];
   experienceTitle: string; job: string; jobDescription: string;
@@ -40,10 +40,11 @@ export const copy: Record<Language, Copy> = {
     logisticsNote: "2,119 automated tests and three microservices in the documented local release. The hosted demo is a separate Java/PostgreSQL application with simulated fleet data — not the complete enterprise stack.",
     logisticsFacts: [["2,119", "Tests passed locally"], ["3", "Local microservices"], ["3", "Interface languages"]],
     logisticsScreens: ["Control tower", "Driver analysis"],
-    financeCategory: "Multi-tenant financial SaaS",
-    financeDescription: "Multi-company financial management with PostgreSQL row-level security, role-based access, cash flow, contacts and transaction management. Server-side currency conversion preserves original amounts and historical exchange rates.",
-    financeNote: "Portfolio demonstration project, not a banking service.",
-    financeScreens: ["Dashboard", "Cash flow", "Transactions"],
+    comandoCategory: "Local-first institutional management",
+    comandoDescription: "A full-stack platform for school leadership, combining event calendars, meeting records, duty schedules and educational planning. A local AI assistant proposes events for human review, with session-based authentication and audit trails.",
+    comandoNote: "Public anonymized source verified locally: 312 contract checks and 150 Java tests passed. The screenshots show an isolated, empty demonstration database; no institutional records are exposed. No hosted application is offered.",
+    comandoScreens: ["Overview"],
+    comandoFacts: [["462", "Tests passed locally"], ["7", "Database migrations"], ["Local", "AI assistant"]],
     expertiseTitle: "Technical expertise",
     skillGroups: ["Backend & data", "Frontend & product", "Infrastructure & quality"],
     aboutTitle: "About me",
@@ -82,10 +83,11 @@ export const copy: Record<Language, Copy> = {
     logisticsNote: "2.119 testes automatizados e três microsserviços na versão local documentada. A demonstração pública é uma aplicação Java/PostgreSQL separada, com dados de frota simulados — não a plataforma empresarial completa.",
     logisticsFacts: [["2.119", "Testes locais aprovados"], ["3", "Microsserviços locais"], ["3", "Idiomas na interface"]],
     logisticsScreens: ["Torre de controle", "Análise do motorista"],
-    financeCategory: "SaaS financeiro multiempresa",
-    financeDescription: "Gestão financeira multiempresa com Row Level Security no PostgreSQL, acesso por função, fluxo de caixa, contatos e transações. A conversão de moedas no servidor preserva valores originais e taxas de câmbio históricas.",
-    financeNote: "Projeto demonstrativo de portfólio, não é um serviço bancário.",
-    financeScreens: ["Dashboard", "Fluxo de caixa", "Transações"],
+    comandoCategory: "Gestão institucional local-first",
+    comandoDescription: "Plataforma full stack para gestão escolar, com agenda de eventos, pautas de reuniões, escalas de serviço e planejamento pedagógico. O assistente de IA local propõe compromissos para revisão humana, com autenticação por sessão e trilhas de auditoria.",
+    comandoNote: "Código público anonimizado validado localmente: 312 verificações de contrato e 150 testes Java aprovados. As capturas mostram uma demonstração isolada com banco vazio, sem dados institucionais. Não há aplicação hospedada.",
+    comandoScreens: ["Visão geral"],
+    comandoFacts: [["462", "Testes locais aprovados"], ["7", "Migrações de banco"], ["Local", "Assistente de IA"]],
     expertiseTitle: "Competências técnicas",
     skillGroups: ["Backend e dados", "Frontend e produto", "Infraestrutura e qualidade"],
     aboutTitle: "Sobre mim",
@@ -124,10 +126,11 @@ export const copy: Record<Language, Copy> = {
     logisticsNote: "2.119 pruebas automatizadas y tres microservicios en la versión local documentada. La demostración pública es una aplicación Java/PostgreSQL separada con datos de flota simulados, no la plataforma empresarial completa.",
     logisticsFacts: [["2.119", "Pruebas locales superadas"], ["3", "Microservicios locales"], ["3", "Idiomas de interfaz"]],
     logisticsScreens: ["Torre de control", "Análisis del conductor"],
-    financeCategory: "SaaS financiero multiempresa",
-    financeDescription: "Gestión financiera multiempresa con Row Level Security en PostgreSQL, acceso por roles, flujo de caja, contactos y transacciones. La conversión de divisas en el servidor conserva los importes originales y los tipos de cambio históricos.",
-    financeNote: "Proyecto demostrativo de portafolio, no un servicio bancario.",
-    financeScreens: ["Panel", "Flujo de caja", "Transacciones"],
+    comandoCategory: "Gestión institucional local-first",
+    comandoDescription: "Plataforma full stack para la gestión escolar, con agenda de eventos, reuniones, turnos de servicio y planificación educativa. Un asistente de IA local propone compromisos para revisión humana, con autenticación por sesión y registros de auditoría.",
+    comandoNote: "Código público anonimizado y verificado localmente: 312 comprobaciones de contrato y 150 pruebas Java superadas. Las capturas muestran una demostración aislada con base de datos vacía, sin registros institucionales. No hay aplicación alojada.",
+    comandoScreens: ["Vista general"],
+    comandoFacts: [["462", "Pruebas locales superadas"], ["7", "Migraciones de datos"], ["Local", "Asistente de IA"]],
     expertiseTitle: "Competencias técnicas",
     skillGroups: ["Backend y datos", "Frontend y producto", "Infraestructura y calidad"],
     aboutTitle: "Sobre mí",
@@ -174,13 +177,13 @@ export const projects = [
     stack: ["Java 25", "Spring Boot 4", "React", "TypeScript", "PostgreSQL", "Docker", "Prometheus", "Grafana"],
   },
   {
-    id: "wjrfin", name: "WJRFIN", flagship: false,
-    live: "https://wjrfin.vercel.app/",
-    repository: "https://github.com/wilsonjr-create/WJRFIN",
-    documentation: null,
-    pictures: ["/images/wjrfin/dashboard.png", "/images/wjrfin/cash-flow.png", "/images/wjrfin/transactions.png"],
-    devicePreviews: { tablet: "/images/wjrfin/tablet.webp", phone: "/images/wjrfin/phone.webp" },
-    stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "RLS"],
+    id: "wilson-comando", name: "WILSON COMANDO", flagship: false,
+    live: null,
+    repository: "https://github.com/wilsonjr-create/WILSON-COMANDO",
+    documentation: "https://github.com/wilsonjr-create/WILSON-COMANDO/blob/main/docs/ARCHITECTURE.md",
+    pictures: ["/images/wilson-comando/dashboard.webp"],
+    devicePreviews: { tablet: "/images/wilson-comando/tablet.webp", phone: "/images/wilson-comando/phone.webp" },
+    stack: ["Java 25", "Spring Boot 4", "Next.js 16", "TypeScript", "PostgreSQL 17", "Flyway", "Spring Security", "Ollama"],
   },
 ];
 

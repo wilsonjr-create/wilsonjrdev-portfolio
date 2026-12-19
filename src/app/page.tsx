@@ -92,23 +92,23 @@ export default function Home() {
                   <div>
                     {project.flagship && <div className="project-label"><span className="status-light" />{t.featured}</div>}
                     <h3>{project.name}</h3>
-                    <p className="project-category">{project.flagship ? t.logisticsCategory : t.financeCategory}</p>
+                    <p className="project-category">{project.flagship ? t.logisticsCategory : t.comandoCategory}</p>
                   </div>
                   <div className="project-links">
-                    <ExternalLink className="button primary compact" href={project.live}>{t.demo}</ExternalLink>
-                    <ExternalLink className="button secondary compact" href={project.repository}>{t.source}</ExternalLink>
+                    {project.live && <ExternalLink className="button primary compact" href={project.live}>{t.demo}</ExternalLink>}
+                    <ExternalLink className={`button ${project.live ? "secondary" : "primary"} compact`} href={project.repository}>{t.source}</ExternalLink>
                     {project.documentation && <ExternalLink className="inline-link" href={project.documentation}>{t.evidence}</ExternalLink>}
                   </div>
                 </div>
-                <ProjectGallery project={project} labels={project.flagship ? t.logisticsScreens : t.financeScreens} expand={t.expand} close={t.close} language={language} />
+                <ProjectGallery project={project} labels={project.flagship ? t.logisticsScreens : t.comandoScreens} expand={t.expand} close={t.close} language={language} />
                 <div className="project-content">
                   <div>
-                    <p className="project-description">{project.flagship ? t.logisticsDescription : t.financeDescription}</p>
+                    <p className="project-description">{project.flagship ? t.logisticsDescription : t.comandoDescription}</p>
                     <div className="tags">{project.stack.map(item => <span key={item}>{item}</span>)}</div>
                   </div>
                   <div>
-                    {project.flagship && <dl className="project-facts">{t.logisticsFacts.map(([value, label]) => <div key={label}><dt>{value}</dt><dd>{label}</dd></div>)}</dl>}
-                    <p className="project-note">{project.flagship ? t.logisticsNote : t.financeNote}</p>
+                    <dl className="project-facts">{(project.flagship ? t.logisticsFacts : t.comandoFacts).map(([value, label]) => <div key={label}><dt>{value}</dt><dd>{label}</dd></div>)}</dl>
+                    <p className="project-note">{project.flagship ? t.logisticsNote : t.comandoNote}</p>
                   </div>
                 </div>
               </article>

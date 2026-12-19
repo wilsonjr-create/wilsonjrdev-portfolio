@@ -8,9 +8,9 @@ type Project = (typeof projects)[number];
 type Device = "desktop" | "tablet" | "phone";
 
 const deviceCopy = {
-  en: { desktop: "Desktop", tablet: "Tablet", phone: "Mobile", desktopView: "Desktop view", logisticsNote: "Tablet and mobile: original app in a local simulation with fictional delivery data.", financeNote: "Tablet and mobile: original dashboard with sample transactions.", financeDashboard: "Dashboard preview · sample data" },
-  pt: { desktop: "Desktop", tablet: "Tablet", phone: "Celular", desktopView: "Tela desktop", logisticsNote: "Tablet e celular: aplicativo original em simulação local com dados fictícios de entregas.", financeNote: "Tablet e celular: dashboard original com transações de exemplo.", financeDashboard: "Prévia do dashboard · dados de exemplo" },
-  es: { desktop: "Escritorio", tablet: "Tableta", phone: "Móvil", desktopView: "Vista de escritorio", logisticsNote: "Tableta y móvil: aplicación original en simulación local con datos ficticios de entregas.", financeNote: "Tableta y móvil: panel original con transacciones de ejemplo.", financeDashboard: "Vista previa del panel · datos de ejemplo" },
+  en: { desktop: "Desktop", tablet: "Tablet", phone: "Mobile", desktopView: "Desktop view", logisticsNote: "Tablet and mobile: original app in a local simulation with fictional delivery data.", comandoNote: "Actual desktop, tablet and mobile views from the isolated public demo.", comandoDashboard: "Overview · anonymized demo", localDemo: "localhost:13010 · local demo" },
+  pt: { desktop: "Desktop", tablet: "Tablet", phone: "Celular", desktopView: "Tela desktop", logisticsNote: "Tablet e celular: aplicativo original em simulação local com dados fictícios de entregas.", comandoNote: "Capturas reais em desktop, tablet e celular da demo pública isolada.", comandoDashboard: "Visão geral · demo anonimizada", localDemo: "localhost:13010 · demo local" },
+  es: { desktop: "Escritorio", tablet: "Tableta", phone: "Móvil", desktopView: "Vista de escritorio", logisticsNote: "Tableta y móvil: aplicación original en simulación local con datos ficticios de entregas.", comandoNote: "Capturas reales de escritorio, tableta y móvil de la demo pública aislada.", comandoDashboard: "Vista general · demo anonimizada", localDemo: "localhost:13010 · demo local" },
 };
 
 export default function ProjectGallery({ project, labels, expand, close, language }: {
@@ -33,8 +33,8 @@ export default function ProjectGallery({ project, labels, expand, close, languag
   };
   const labelsForDevice: Record<Device, string> = {
     desktop: labels[active],
-    tablet: project.flagship ? labels[1] : t.financeDashboard,
-    phone: project.flagship ? labels[0] : t.financeDashboard,
+    tablet: project.flagship ? labels[1] : t.comandoDashboard,
+    phone: project.flagship ? labels[0] : t.comandoDashboard,
   };
   const open = (selected: Device, button: HTMLButtonElement) => {
     trigger.current = button;
@@ -43,12 +43,12 @@ export default function ProjectGallery({ project, labels, expand, close, languag
   };
   const name = (selected: Device) => `${project.name} — ${t[selected]} · ${labelsForDevice[selected]}`;
   return (
-    <div className={`project-gallery device-gallery${project.flagship ? "" : " finance-gallery"}`}>
+    <div className={`project-gallery device-gallery${project.flagship ? "" : " comando-gallery"}`}>
       <div className="device-stage">
         <button type="button" className="device desktop-device" aria-label={`${expand}: ${name("desktop")}`} onClick={event => open("desktop", event.currentTarget)}>
           <div className="device-browser-bar" aria-hidden="true">
             <div className="window-dots"><i /><i /><i /></div>
-            <span>{new URL(project.live).hostname}</span>
+            <span>{project.live ? new URL(project.live).hostname : t.localDemo}</span>
             <span className="device-browser-expand">⤢</span>
           </div>
           <div className="device-desktop-screen">
@@ -73,13 +73,13 @@ export default function ProjectGallery({ project, labels, expand, close, languag
       <div className="device-gallery-footer">
         <div className="gallery-tabs" aria-label={t.desktopView}>
           <span className="gallery-tabs-label">{t.desktopView}</span>
-          {labels.map((label, i) => (
+          {labels.length === 1 ? <span className="gallery-tab selected">{labels[0]}</span> : labels.map((label, i) => (
             <button key={project.pictures[i]} type="button" className={i === active ? "gallery-tab selected" : "gallery-tab"} aria-pressed={i === active} onClick={() => setActive(i)}>
               {label}
             </button>
           ))}
         </div>
-        <p className="device-preview-note">{project.flagship ? t.logisticsNote : t.financeNote}</p>
+        <p className="device-preview-note">{project.flagship ? t.logisticsNote : t.comandoNote}</p>
       </div>
       <dialog ref={dialog} className="image-dialog device-dialog" onClose={() => trigger.current?.focus()} onClick={event => { if (event.target === event.currentTarget) dialog.current?.close(); }}>
         <div className="dialog-inner">
@@ -87,7 +87,7 @@ export default function ProjectGallery({ project, labels, expand, close, languag
             <strong>{name(device)}</strong>
             <button type="button" autoFocus onClick={() => dialog.current?.close()} aria-label={close}>×</button>
           </div>
-          <Image src={images[device]} alt={name(device)} width={device === "phone" ? 390 : device === "tablet" ? 820 : 1440} height={device === "phone" ? 844 : device === "tablet" ? 1180 : 900} unoptimized />
+          <Image src={images[device]} alt={name(device)} width={project.flagship ? (device === "phone" ? 390 : device === "tablet" ? 820 : 1440) : (device === "phone" ? 377 : device === "tablet" ? 565 : 1904)} height={project.flagship ? (device === "phone" ? 844 : device === "tablet" ? 1180 : 900) : (device === "phone" ? 817 : device === "tablet" ? 813 : 909)} unoptimized />
         </div>
       </dialog>
     </div>
