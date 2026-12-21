@@ -14,7 +14,7 @@ const headings: Record<Language, string> = {
   es: "Ingeniero de Software.",
 };
 const navigationIds = ["work", "stack", "experience", "contact"];
-const profile = "/images/wilson-profile.png";
+const profile = "/images/wilson-profile.webp";
 
 function ExternalLink({ href, children, className = "" }: { href: string; children: React.ReactNode; className?: string }) {
   return <a href={href} target="_blank" rel="noopener noreferrer" className={className}>{children}<span aria-hidden="true">↗</span></a>;
