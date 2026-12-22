@@ -107,6 +107,7 @@ main, footer { position: relative; z-index: 1; }
 .window-dots i:first-child { background: #94afcb; }
 .device-browser-expand { line-height: 1; font-size: 16px; color: #9dc8ff; }
 .device-desktop-screen { position: relative; aspect-ratio: 1348 / 926; width: 100%; background: #07101c; }
+.bank-gallery .device-desktop-screen { aspect-ratio: 1440 / 900; }
 .comando-gallery .device-stage { aspect-ratio: 2.12; }
 .comando-gallery .device-desktop-screen { aspect-ratio: 1904 / 909; }
 .comando-gallery .desktop-device { top: 7%; }

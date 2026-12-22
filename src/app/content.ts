@@ -12,6 +12,8 @@ type Copy = {
   workCta: string; cv: string; cvIreland: string; experienceMetric: string; stackMetric: string;
   workTitle: string; featured: string;
   demo: string; source: string; evidence: string; expand: string; close: string;
+  bankCategory: string; bankDescription: string; bankNote: string;
+  bankFacts: [string, string][]; bankScreens: string[];
   logisticsCategory: string; logisticsDescription: string; logisticsNote: string;
   logisticsFacts: [string, string][];
   logisticsScreens: string[]; comandoCategory: string; comandoDescription: string;
@@ -35,6 +37,11 @@ export const copy: Record<Language, Copy> = {
     experienceMetric: "Years in development & IT", stackMetric: "Backend to frontend",
     workTitle: "Selected projects", featured: "Flagship project",
     demo: "Launch demo", source: "Source code", evidence: "Engineering documentation", expand: "View full image", close: "Close image",
+    bankCategory: "Digital banking sandbox · EUR",
+    bankDescription: "A full-stack banking simulation built around an immutable double-entry ledger and a modular Java core. It combines internal transfers, account management, savings, card and investment simulations with a responsive Next.js interface and a same-origin backend-for-frontend.",
+    bankNote: "The local release passed 66 acceptance gates, including security, load, observability and recovery checks. GitHub Actions passed the release pipeline. All funds and card operations are simulated; no public banking service or production deployment is offered.",
+    bankFacts: [["66/66", "Local acceptance gates"], ["18", "Database migrations"], ["9", "Interface languages"]],
+    bankScreens: ["Dashboard", "Credit cards", "Investments"],
     logisticsCategory: "Logistics operations platform",
     logisticsDescription: "A transport control tower for fleet coordination, delivery execution, interactive route tracking and operational analytics. Designed with a Java microservice architecture and a React interface.",
     logisticsNote: "2,119 automated tests and three microservices in the documented local release. The hosted demo is a separate Java/PostgreSQL application with simulated fleet data — not the complete enterprise stack.",
@@ -78,6 +85,11 @@ export const copy: Record<Language, Copy> = {
     experienceMetric: "Anos em desenvolvimento e TI", stackMetric: "Do backend ao frontend",
     workTitle: "Projetos", featured: "Projeto principal",
     demo: "Abrir demonstração", source: "Código-fonte", evidence: "Documentação técnica", expand: "Ampliar imagem", close: "Fechar imagem",
+    bankCategory: "Simulação bancária digital · EUR",
+    bankDescription: "Uma simulação bancária full stack baseada em um ledger imutável de partidas dobradas e um núcleo modular em Java. Reúne transferências internas, gestão de contas, cofrinhos, simulações de cartões e investimentos em uma interface Next.js responsiva com backend-for-frontend de mesma origem.",
+    bankNote: "A versão local aprovou 66 etapas de homologação, incluindo segurança, carga, observabilidade e recuperação. O pipeline no GitHub Actions foi aprovado. Todo o dinheiro e as operações com cartões são simulados; não há serviço bancário público nem implantação em produção.",
+    bankFacts: [["66/66", "Etapas locais aprovadas"], ["18", "Migrações de banco"], ["9", "Idiomas na interface"]],
+    bankScreens: ["Visão geral", "Cartões de crédito", "Investimentos"],
     logisticsCategory: "Plataforma de operações logísticas",
     logisticsDescription: "Uma torre de controle de transportes para coordenação de frota, execução de entregas, rastreamento interativo de rotas e análise operacional. Projetada com arquitetura de microsserviços Java e interface React.",
     logisticsNote: "2.119 testes automatizados e três microsserviços na versão local documentada. A demonstração pública é uma aplicação Java/PostgreSQL separada, com dados de frota simulados — não a plataforma empresarial completa.",
@@ -121,6 +133,11 @@ export const copy: Record<Language, Copy> = {
     experienceMetric: "Años en desarrollo y TI", stackMetric: "Del backend al frontend",
     workTitle: "Proyectos", featured: "Proyecto principal",
     demo: "Abrir demostración", source: "Código fuente", evidence: "Documentación técnica", expand: "Ampliar imagen", close: "Cerrar imagen",
+    bankCategory: "Simulación bancaria digital · EUR",
+    bankDescription: "Una simulación bancaria full stack basada en un registro contable inmutable de partida doble y un núcleo modular en Java. Integra transferencias internas, gestión de cuentas, ahorro, simulaciones de tarjetas e inversiones en una interfaz Next.js adaptable con un backend-for-frontend del mismo origen.",
+    bankNote: "La versión local superó 66 etapas de aceptación, incluidas seguridad, carga, observabilidad y recuperación. El pipeline de GitHub Actions fue aprobado. Todos los fondos y operaciones con tarjetas son simulados; no se ofrece un servicio bancario público ni un despliegue en producción.",
+    bankFacts: [["66/66", "Etapas locales superadas"], ["18", "Migraciones de base de datos"], ["9", "Idiomas de interfaz"]],
+    bankScreens: ["Vista general", "Tarjetas de crédito", "Inversiones"],
     logisticsCategory: "Plataforma de operaciones logísticas",
     logisticsDescription: "Una torre de control de transporte para coordinar flotas, ejecutar entregas, seguir rutas de manera interactiva y analizar operaciones. Diseñada con una arquitectura de microservicios Java y una interfaz React.",
     logisticsNote: "2.119 pruebas automatizadas y tres microservicios en la versión local documentada. La demostración pública es una aplicación Java/PostgreSQL separada con datos de flota simulados, no la plataforma empresarial completa.",
@@ -164,6 +181,19 @@ export const skillSets = [
 ];
 
 export const projects = [
+  {
+    id: "wj-bank", name: "WJ BANK", flagship: true,
+    live: null,
+    repository: "https://github.com/wilsonjr-create/WJ-BANK",
+    documentation: "https://github.com/wilsonjr-create/WJ-BANK#architecture",
+    pictures: [
+      "/images/wj-bank/dashboard-desktop.png",
+      "/images/wj-bank/credit.png",
+      "/images/wj-bank/investments.png",
+    ],
+    devicePreviews: { tablet: "/images/wj-bank/dashboard-tablet.png", phone: "/images/wj-bank/dashboard-mobile.png" },
+    stack: ["Java 25", "Spring Boot 4", "Next.js 16", "TypeScript", "PostgreSQL 17", "Flyway", "Docker", "GitHub Actions", "Prometheus", "Grafana"],
+  },
   {
     id: "wj-logistics", name: "WJ LOGISTICS", flagship: true,
     live: "https://wj-logistics-demo.vercel.app/",

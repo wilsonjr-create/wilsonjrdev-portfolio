@@ -86,13 +86,19 @@ export default function Home() {
             <h2>{t.workTitle}</h2>
           </div>
           <div className="projects">
-            {projects.map(project => (
+            {projects.map(project => {
+              const details = project.id === "wj-bank"
+                ? { category: t.bankCategory, description: t.bankDescription, screens: t.bankScreens, facts: t.bankFacts, note: t.bankNote }
+                : project.id === "wj-logistics"
+                  ? { category: t.logisticsCategory, description: t.logisticsDescription, screens: t.logisticsScreens, facts: t.logisticsFacts, note: t.logisticsNote }
+                  : { category: t.comandoCategory, description: t.comandoDescription, screens: t.comandoScreens, facts: t.comandoFacts, note: t.comandoNote };
+              return (
               <article id={project.id} key={project.id} className={`project ${project.flagship ? "flagship" : ""}`}>
                 <div className="project-header">
                   <div>
                     {project.flagship && <div className="project-label"><span className="status-light" />{t.featured}</div>}
                     <h3>{project.name}</h3>
-                    <p className="project-category">{project.flagship ? t.logisticsCategory : t.comandoCategory}</p>
+                    <p className="project-category">{details.category}</p>
                   </div>
                   <div className="project-links">
                     {project.live && <ExternalLink className="button primary compact" href={project.live}>{t.demo}</ExternalLink>}
@@ -100,19 +106,20 @@ export default function Home() {
                     {project.documentation && <ExternalLink className="inline-link" href={project.documentation}>{t.evidence}</ExternalLink>}
                   </div>
                 </div>
-                <ProjectGallery project={project} labels={project.flagship ? t.logisticsScreens : t.comandoScreens} expand={t.expand} close={t.close} language={language} />
+                <ProjectGallery project={project} labels={details.screens} expand={t.expand} close={t.close} language={language} />
                 <div className="project-content">
                   <div>
-                    <p className="project-description">{project.flagship ? t.logisticsDescription : t.comandoDescription}</p>
+                    <p className="project-description">{details.description}</p>
                     <div className="tags">{project.stack.map(item => <span key={item}>{item}</span>)}</div>
                   </div>
                   <div>
-                    <dl className="project-facts">{(project.flagship ? t.logisticsFacts : t.comandoFacts).map(([value, label]) => <div key={label}><dt>{value}</dt><dd>{label}</dd></div>)}</dl>
-                    <p className="project-note">{project.flagship ? t.logisticsNote : t.comandoNote}</p>
+                    <dl className="project-facts">{details.facts.map(([value, label]) => <div key={label}><dt>{value}</dt><dd>{label}</dd></div>)}</dl>
+                    <p className="project-note">{details.note}</p>
                   </div>
                 </div>
               </article>
-            ))}
+              );
+            })}
           </div>
         </section>
 

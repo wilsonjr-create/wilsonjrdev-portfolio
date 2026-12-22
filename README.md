@@ -6,10 +6,12 @@ Personal software engineering portfolio with English, Portuguese and Spanish int
 
 ## Featured projects
 
+- **WJ Bank** — full-stack digital banking sandbox with an immutable EUR double-entry ledger, modular Java core, responsive Next.js interface, 18 database migrations and 66 locally passed acceptance gates. [Source and engineering documentation](https://github.com/wilsonjr-create/WJ-BANK). Local simulation only; no public banking service or real funds.
+
 - **WJ Logistics** — Java / Spring Boot logistics platform and interactive public demonstration.
 - **Wilson Comando** — school leadership organizer with separate Java/Spring Boot local and Next.js/Supabase cloud editions. The original local source passed 312 contract checks and 150 Java tests. The privately deployed cloud release passed 26 authentication checks, 21 original assistant checks and 16 isolated integration groups, plus a production build. The cloud assistant uses deterministic Portuguese-language interpretation and human confirmation, not an external LLM. [Anonymized cloud source and documentation](https://github.com/wilsonjr-create/WILSON-COMANDO/tree/cloud/1.0.0). No production access or data is public.
 
-Project descriptions distinguish demonstration environments from locally validated infrastructure. The project screenshots show their original frontends. WJ Logistics device previews were rendered locally at 820 × 1180 and 390 × 844 with fictional data. Wilson Comando screenshots were captured from the isolated public demo with an empty database at desktop (1904 × 909), tablet (565 × 813) and mobile (377 × 817) dimensions. No institutional or production account or records are shown. Each device can be expanded independently.
+Project descriptions distinguish demonstration environments from locally validated infrastructure. WJ Bank screenshots are actual synthetic-demo captures at desktop (1440 × 900), tablet (820 × 1180) and mobile (390 × 844) resolutions, with additional desktop credit and investment views. The project screenshots show their original frontends. WJ Logistics device previews were rendered locally at 820 × 1180 and 390 × 844 with fictional data. Wilson Comando screenshots were captured from the isolated public demo with an empty database at desktop (1904 × 909), tablet (565 × 813) and mobile (377 × 817) dimensions. No institutional or production account or records are shown. Each device can be expanded independently.
 
 ## Development
 
